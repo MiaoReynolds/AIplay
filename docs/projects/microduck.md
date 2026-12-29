@@ -9,16 +9,36 @@ description: 用十颗飞特舵机组装 Microduck 双腿，核对髋部编号�
 
 **本次实作记录到双腿与髋部合装。** 后面的标定、站立和迈步是课程实验目标。
 
-## 十颗舵机装在哪里？
+![Microduck 双足机器鸭概念插图](../assets/images/microduck.svg)
+
+## 六个阶段装出一只机器鸭
+
+一只机器鸭有 **15 颗舵机**。十颗负责双腿，另外五颗让它伸脖子、点头、转头、歪头和开合鸭嘴。下面按 Radxa ZERO 3W 版的装配顺序，把 47 步整理成六个阶段。
+
+1. **准备与编号 · 01–03**　先在桌面配置主控，再[逐颗设置舵机 ID](https://microduck-robot.com/zh-cn/tools/servo-driver-board-setup/)，读回编号后贴标签。机械组装期间取下电池。
+2. **双腿与脚掌 · 04–14**　从左腿开始，依次连接大腿、小腿、脚踝和脚掌。装好[髋部连杆](https://microduck-robot.com/zh-cn/tools/robot-duck-radxa-3d-assembly/#step-hipLinkL)后，镜像装右腿，最后贴软脚底。
+3. **髋部合装 · 15–21**　把转向舵机装到底板上，放入姿态传感器，再装支架与侧摆舵机。盖好髋部后接入双腿，检查左右脚能否平行落地。
+4. **躯干与颈部 · 22–28**　先固定电池触点板和配电板，确认线束没有被压住再合壳。装好大腿外壳，把颈部固定在躯干上。
+5. **头部与感知 · 29–41**　组合转头和歪头关节，安装鸭嘴与头座。依次装入摄像头、测距传感器、Radxa 主板和扩展板，核对颈部排线、喇叭和传感器接线后再封壳。
+6. **首次站立 · 42–47**　按对应版本的接线图复核后再装电池。扫描应找到 15 颗舵机和姿态传感器（ID 200）。按教程摆好中位姿势并校准，确认姿态读数方向正确后，扶稳机身试站。
+
+**对照 3D 模型**　[Radxa ZERO 3W 完整版 · 47 步](https://microduck-robot.com/zh-cn/tools/robot-duck-radxa-3d-assembly/)　／　[Arduino UNO Q 版 · 37 步](https://microduck-robot.com/zh-cn/tools/robot-duck-3d-assembly/)
+
+!!! warning "先确认版本，再贴左右腿标签"
+    本页采用 Radxa 版编号。Arduino UNO Q 版的左右腿编号正好相反，请按对应教程装配和标定。
+
+## 十颗腿部舵机装在哪里？
 
 以机器鸭自己的左右为准。面对鸭嘴时，你看到的左边是它的右腿。装配前先贴好编号，翻转支架后仍能按标签找回每个关节。
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:.7rem;text-align:center;margin:1.4em 0">
-<div style="background:#087c8020;border-top:4px solid #09918e;padding:1em .2em;border-radius:8px"><strong>鸭子左腿</strong><br>髋部上方　20<br>髋部下方　21<hr>腿部其余舵机<br><strong>22 · 23 · 24</strong></div>
-<div style="background:#e6951820;border-top:4px solid #e69518;padding:1em .2em;border-radius:8px"><strong>鸭子右腿</strong><br>髋部上方　10<br>髋部下方　11<hr>腿部其余舵机<br><strong>12 · 13 · 14</strong></div>
+<div style="background:#087c8020;border-top:4px solid #09918e;padding:1em .2em;border-radius:8px"><strong>鸭子左腿</strong><br>髋部上方　20<br>髋部下方　21<hr>髋部前后　22<br>膝盖　23<br>脚踝　24</div>
+<div style="background:#e6951820;border-top:4px solid #e69518;padding:1em .2em;border-radius:8px"><strong>鸭子右腿</strong><br>髋部上方　10<br>髋部下方　11<hr>髋部前后　12<br>膝盖　13<br>脚踝　14</div>
 </div>
 
-## 从零件到双腿合装
+**头颈编号**　30 控制颈部前后摆动，31 点头，32 转头，33 歪头，34 开合鸭嘴。
+
+## 工作台笔记 · 双腿合装
 
 1. **先试装左腿。** 把舵盘、轴承和金属大腿板放在一起比对。舵盘比板孔小一圈时，先量舵盘外径、板孔内径和轴承内外径，再分别试配。固定孔没有对齐时，别用螺丝硬拉。
 2. **镜像装好右腿。** 对照左腿检查支架朝向和出线位置。本次腿部装配大多用 **M2 × 6 mm** 螺丝，脚踝处有一颗用 **M2.5**。把它单独放好，长度按实际孔深核对。

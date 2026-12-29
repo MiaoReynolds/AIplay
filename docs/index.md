@@ -42,6 +42,14 @@ hide:
       <span id="project-count" role="status" aria-live="polite"></span>
     </div>
   <div class="bento-grid">
+    <a href="projects/microduck/" class="bento-card">
+      <div class="bento-content-wrapper">
+        <span class="bento-tag">Robotics</span>
+        <h3 class="bento-title">Build a Microduck</h3>
+        <p class="bento-desc">Assemble a 15-servo robot duck in six stages, then explore balance and first steps in three hands-on labs.</p>
+        <div class="bento-image-wrapper"><img decoding="async" src="assets/images/microduck.svg" alt="Illustration of a two-legged Microduck robot"></div>
+      </div>
+    </a>
     <a href="projects/ai-infrastructure-landscape/" class="bento-card">
       <div class="bento-content-wrapper">
         <span class="bento-tag">AI Infrastructure</span>
