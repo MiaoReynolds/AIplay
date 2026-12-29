@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 500" width="800" height="500">
+<title>Microduck · 双足机器鸭概念示意</title>
+<defs>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#77a59b"/></pattern>
+<linearGradient id="shell" x2=".3" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#a9c8c6"/></linearGradient>
+<g id="joint"><circle r="25" fill="#243d44"/><circle r="16" fill="#85aaa8"/><circle r="8" fill="#182f34"/></g>
+<g id="leg" stroke="#152f35" stroke-width="6" stroke-linejoin="round">
+<path d="M0 0L-24 62L10 119" stroke-width="40" fill="none"/><path d="M0 0L-24 62L10 119" stroke="#c8e3de" stroke-width="26" fill="none"/>
+<path d="M-15 111h49l21 37H-76q-2-21 40-26Z" fill="#ffae26"/>
+<use xlink:href="#joint"/><use xlink:href="#joint" x="-24" y="62"/><use xlink:href="#joint" x="10" y="116"/>
+</g></defs>
+<rect width="800" height="500" fill="#d6eee7"/><rect width="800" height="500" fill="url(#grid)"/>
+<circle cx="411" cy="245" r="218" fill="#fbf7e6"/>
+<ellipse cx="406" cy="453" rx="191" ry="17" fill="#325e59" opacity=".18"/>
+<use xlink:href="#leg" x="345" y="285"/>
+<g stroke="#152f35" stroke-width="7" stroke-linejoin="round">
+<path d="M377 215l-7-78 66-3 12 91" fill="#496971"/>
+<path d="M305 232Q313 195 366 197L502 201Q537 201 542 238L546 272Q545 310 488 314H355Q299 311 305 232Z" fill="url(#shell)"/>
+<path d="M378 228h134l-11 54H387Z" fill="#24454a"/>
+<path d="M411 241v26m19-26v26m19-26v26" stroke="#8bc5bb"/>
+<use xlink:href="#leg" x="483" y="302"/>
+<g transform="rotate(-7 370 115)">
+<rect x="263" y="40" width="220" height="139" rx="55" fill="url(#shell)"/>
+<rect x="270" y="59" width="157" height="87" rx="38" fill="#162f39"/>
+<circle cx="304" cy="96" r="15" fill="#72f4d8"/><circle cx="388" cy="96" r="15" fill="#72f4d8"/>
+<path d="M283 121Q209 126 233 154Q260 183 353 159L360 130Z" fill="#ff9c17"/>
+<path d="M263 123Q199 133 230 146Q266 155 356 141L348 119Q300 108 263 123Z" fill="#ffce47"/>
+<circle cx="453" cy="111" r="13" fill="#729b99"/>
+</g></g>
+<g fill="none" stroke="#326960" stroke-width="3"><path d="M482 86h64l38-34h162M547 235h180M260 350h-54l-32-32H50"/></g>
+<g font-family="Consolas, monospace" font-weight="bold" font-size="24" fill="#204c48"><text x="589" y="43">30 – 34</text><text x="564" y="225">15 SERVOS</text><text x="50" y="307">10 + 20</text></g></svg>
