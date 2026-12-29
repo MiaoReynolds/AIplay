@@ -1,62 +1,107 @@
 ---
-title: Microduck 机器鸭组装与课程项目
-description: 用十颗飞特舵机组装 Microduck 双腿，核对髋部编号、轴承和脚踝螺丝，再设计一次重心转移实验。
+title: Build a Microduck | Assembly Guide and Robotics Course
+description: Build a Radxa ZERO 3W robot duck in six stages, map all 15 servos and explore balance in three hands-on robotics labs.
 ---
 
-# Microduck 机器鸭组装与课程项目
+# Build a Microduck
 
-机器鸭迈出第一步之前，怎样才能把一只脚抬起来？在这门双足机器人实践课里，我们先用十颗飞特舵机装好两条腿，再观察身体向一侧移动时，另一只脚什么时候能离开地面。
+What has to happen before a robot duck can lift one foot? Build the legs, find out how five motors share the work on each side, then try shifting the duck’s weight without tipping it over.
 
-**本次实作记录到双腿与髋部合装。** 后面的标定、站立和迈步是课程实验目标。
+![Microduck robots sitting side by side in different colors](../assets/images/microduck-squad.jpg)
 
-![Microduck 双足机器鸭概念插图](../assets/images/microduck.svg)
+*Microduck in different colors. Product photography by [Pollen Robotics](https://store.pollen-robotics.com/products/microduck).*
 
-## 六个阶段装出一只机器鸭
+**Radxa ZERO 3W kit · 15 servos · 6 build stages · 3 practical labs**
 
-一只机器鸭有 **15 颗舵机**。十颗负责双腿，另外五颗让它伸脖子、点头、转头、歪头和开合鸭嘴。下面按 Radxa ZERO 3W 版的装配顺序，把 47 步整理成六个阶段。
+[Start the build](#six-stages-from-loose-parts-to-standing) · [Explore the labs](#three-hands-on-robotics-labs)
 
-1. **准备与编号 · 01–03**　先在桌面配置主控，再[逐颗设置舵机 ID](https://microduck-robot.com/zh-cn/tools/servo-driver-board-setup/)，读回编号后贴标签。机械组装期间取下电池。
-2. **双腿与脚掌 · 04–14**　从左腿开始，依次连接大腿、小腿、脚踝和脚掌。装好[髋部连杆](https://microduck-robot.com/zh-cn/tools/robot-duck-radxa-3d-assembly/#step-hipLinkL)后，镜像装右腿，最后贴软脚底。
-3. **髋部合装 · 15–21**　把转向舵机装到底板上，放入姿态传感器，再装支架与侧摆舵机。盖好髋部后接入双腿，检查左右脚能否平行落地。
-4. **躯干与颈部 · 22–28**　先固定电池触点板和配电板，确认线束没有被压住再合壳。装好大腿外壳，把颈部固定在躯干上。
-5. **头部与感知 · 29–41**　组合转头和歪头关节，安装鸭嘴与头座。依次装入摄像头、测距传感器、Radxa 主板和扩展板，核对颈部排线、喇叭和传感器接线后再封壳。
-6. **首次站立 · 42–47**　按对应版本的接线图复核后再装电池。扫描应找到 15 颗舵机和姿态传感器（ID 200）。按教程摆好中位姿势并校准，确认姿态读数方向正确后，扶稳机身试站。
+## Six stages from loose parts to standing
 
-**对照 3D 模型**　[Radxa ZERO 3W 完整版 · 47 步](https://microduck-robot.com/zh-cn/tools/robot-duck-radxa-3d-assembly/)　／　[Arduino UNO Q 版 · 37 步](https://microduck-robot.com/zh-cn/tools/robot-duck-3d-assembly/)
+Our workbench notes cover both legs and the hip assembly. The remaining stages follow the [47-step Radxa 3D guide](https://microduck-robot.com/zh-cn/tools/robot-duck-radxa-3d-assembly/). The photos show the design and range of motion. Use your kit’s diagrams for mounting and wiring.
 
-!!! warning "先确认版本，再贴左右腿标签"
-    本页采用 Radxa 版编号。Arduino UNO Q 版的左右腿编号正好相反，请按对应教程装配和标定。
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:1.3rem;align-items:center" markdown="1">
 
-## 十颗腿部舵机装在哪里？
+<img src="../../assets/images/microduck-workbench.png" alt="Side view of the robot duck showing the neck, hip brackets and orange feet" style="width:100%;border-radius:12px" loading="lazy">
 
-以机器鸭自己的左右为准。面对鸭嘴时，你看到的左边是它的右腿。装配前先贴好编号，翻转支架后仍能按标签找回每个关节。
+<div markdown="1">
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:.7rem;text-align:center;margin:1.4em 0">
-<div style="background:#087c8020;border-top:4px solid #09918e;padding:1em .2em;border-radius:8px"><strong>鸭子左腿</strong><br>髋部上方　20<br>髋部下方　21<hr>髋部前后　22<br>膝盖　23<br>脚踝　24</div>
-<div style="background:#e6951820;border-top:4px solid #e69518;padding:1em .2em;border-radius:8px"><strong>鸭子右腿</strong><br>髋部上方　10<br>髋部下方　11<hr>髋部前后　12<br>膝盖　13<br>脚踝　14</div>
+### 01 · Label every servo
+
+**Steps 1–3.** Set up the controller on the bench. [Assign each servo its ID](https://microduck-robot.com/zh-cn/tools/servo-driver-board-setup/), read it back and label the casing before fitting the brackets. Keep the battery out during mechanical assembly.
+
+### 02 · Build the legs
+
+**Steps 4–14.** Start with the left thigh. Add the shin, ankle and foot, then fit the [hip link in 3D](https://microduck-robot.com/zh-cn/tools/robot-duck-radxa-3d-assembly/#step-hipLinkL). Mirror the assembly on the right and fit the soft soles.
+
+### 03 · Join the hips
+
+**Steps 15–21.** Mount the two hip rotation motors on the base. Fit the orientation sensor, brackets and side-tilt motors before closing the hip assembly. Attach both legs and check that the soles sit parallel.
+
+</div>
 </div>
 
-**头颈编号**　30 控制颈部前后摆动，31 点头，32 转头，33 歪头，34 开合鸭嘴。
+### Workbench notes
 
-## 工作台笔记 · 双腿合装
+On our metal thigh plate, the opening was wider than the servo horn. Check the bearing against the horn and the plate separately before tightening anything. If the mounting holes do not line up, stop and check the fit.
 
-1. **先试装左腿。** 把舵盘、轴承和金属大腿板放在一起比对。舵盘比板孔小一圈时，先量舵盘外径、板孔内径和轴承内外径，再分别试配。固定孔没有对齐时，别用螺丝硬拉。
-2. **镜像装好右腿。** 对照左腿检查支架朝向和出线位置。本次腿部装配大多用 **M2 × 6 mm** 螺丝，脚踝处有一颗用 **M2.5**。把它单独放好，长度按实际孔深核对。
-3. **组装髋部。** 将 10 和 11 配成右髋，20 和 21 配成左髋。每组小号在上、大号在下。先确认上下位置，再接到对应的腿上。
-4. **合装后检查活动空间。** 断电检查两侧脚掌朝向、支架间隙和线束余量。特别留意屈膝时线材是否会被夹住。拍一张标有左右和编号的照片，留作接线与标定的对照。
+Most leg screws in our build were **M2 × 6 mm**. We used an **M2.5** screw at the ankle. Check the thread and depth on your own bracket before choosing the length.
 
-## 课程项目 · 让机器鸭迈出第一步
+### Which motor moves which joint?
 
-### 第一课　找到对应的关节
+Left and right follow the duck’s point of view. When the duck faces you, its right leg is on your left.
 
-支撑好机身，逐个读取舵机 ID。按控制器的标定流程，在允许范围内小幅测试单个关节。两人一组，一人发指令，一人记录实际动作，完成一张 **ID、关节位置、运动方向** 对照表。
+<table>
+<thead><tr><th>Joint motion</th><th>Duck’s left</th><th>Duck’s right</th></tr></thead>
+<tbody>
+<tr><td>Hip rotation</td><td>20</td><td>10</td></tr>
+<tr><td>Hip side tilt</td><td>21</td><td>11</td></tr>
+<tr><td>Hip forward and back</td><td>22</td><td>12</td></tr>
+<tr><td>Knee bend</td><td>23</td><td>13</td></tr>
+<tr><td>Ankle tilt</td><td>24</td><td>14</td></tr>
+</tbody></table>
 
-### 第二课　让两只脚站平
+!!! warning "Check the controller before labeling the legs"
+    The [Arduino UNO Q kit](https://microduck-robot.com/zh-cn/tools/robot-duck-3d-assembly/) swaps the left and right ID ranges. Use the map above only for the Radxa build.
 
-在平整地面上扶稳机身，设定双腿初始姿态。从正面观察两脚是否同时贴地。若一侧脚跟悬空，先检查支架方向和零位，每次只改一个参数，拍下调整前后的差别。
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center">
+<img loading="lazy" style="border-radius:10px;width:100%" src="../../assets/images/microduck-standing.jpg" alt="Cream Microduck standing in an office">
+<img loading="lazy" style="border-radius:10px;width:100%" src="../../assets/images/microduck-sitting.jpg" alt="Cream Microduck sitting with bent knees">
+</div>
 
-### 第三课　从重心转移到抬脚
+*Standing and sitting. Compare the angle of the shins and the height of the hips in each pose.*
 
-在防跌保护下，让身体缓慢向右脚上方移动，再尝试轻抬左脚并放回。换边重复。比较两次动作，哪一侧更容易倾倒？回看视频，找出脚掌开始离地的那一帧。
+### 04 · Fit the body and neck
 
-**结课作品**是一段连续展示站稳、移重、抬脚和落脚的短视频，附上关节对照表和一次调试记录。完成基础动作后，再挑战左右交替迈步。
+**Steps 22–28.** Install the rear support, battery contacts and power distribution board. Check cable clearance before closing the torso and thigh covers. Attach the neck and leave enough slack for it to bend.
+
+### 05 · Give the duck an expressive face
+
+**Steps 29–41.** Assemble the neck joints, fit the beak and attach the head. Mount the camera, distance sensor, Radxa board and expansion board. Check the speaker and sensor connections before closing the shell.
+
+**Head and neck IDs** — 30 moves the neck forward and back, 31 nods, 32 turns the head, 33 tilts it sideways and 34 opens the beak.
+
+### 06 · Check the first stance
+
+**Steps 42–47.** Verify wiring against the kit diagram before installing the battery. Scan for all 15 servos and the orientation sensor (ID 200). Calibrate the neutral pose, verify the sensor responds in the correct direction and support the duck during its first stand.
+
+## Three hands-on robotics labs
+
+![A Microduck demonstration with a game controller](../assets/images/microduck-control.jpg)
+
+### Lab 1 · Match a command to a joint
+
+Support the torso and test one joint at a time within its calibrated limits. One student calls out the ID while a partner records the joint and direction. Compare your results with the map above.
+
+### Lab 2 · Find a level stance
+
+On a flat surface, check whether both heels touch down together. If one lifts, inspect the bracket and neutral position. Change one setting at a time and photograph the stance before and after.
+
+### Lab 3 · Take the weight off one foot
+
+With a spotter supporting the robot against falls, shift its weight toward the right foot. Try lifting the left foot slightly, then set it down. Switch sides. Review the video frame by frame to see when the sole clears the ground.
+
+**Final project** — Film a supported stand, weight shift, foot lift and return. Submit the clip with your joint map and one adjustment that improved the motion.
+
+---
+
+Product photos by [Pollen Robotics](https://store.pollen-robotics.com/products/microduck). The [production robot](https://pollen-robotics.com/microduck/hardware/) uses different hardware from this Radxa kit. Assembly sequence and ID map adapted from [Microduck Robot’s interactive guide](https://microduck-robot.com/zh-cn/tools/robot-duck-radxa-3d-assembly/).
