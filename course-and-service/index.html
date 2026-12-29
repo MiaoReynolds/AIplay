@@ -1702,6 +1702,30 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="AI courses">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ai-and-deep-learning-fundamentals" class="md-nav__link">
+    <span class="md-ellipsis">
+      AI and Deep Learning Fundamentals
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#practical-ai-workshop" class="md-nav__link">
+    <span class="md-ellipsis">
+      Practical AI Workshop
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1824,6 +1848,30 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="AI courses">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ai-and-deep-learning-fundamentals" class="md-nav__link">
+    <span class="md-ellipsis">
+      AI and Deep Learning Fundamentals
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#practical-ai-workshop" class="md-nav__link">
+    <span class="md-ellipsis">
+      Practical AI Workshop
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1877,26 +1925,56 @@
 
 
 
+<style>
+.catalog {max-width:min(1100px,calc(100vw - 2.6rem));margin:auto}
+.catalog .pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.catalog .course {background:var(--lab-surface);border:1px solid var(--lab-line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.catalog .course>p:first-child {margin:0;background:white;padding:.4rem}
+.catalog img {display:block;width:100%;margin:0}
+.catalog .course>p:first-child img {aspect-ratio:16/9}
+.catalog .course>p:not(:first-child),.catalog .course h3 {margin:0 1.1rem .8rem}
+.catalog .course>p:nth-child(2) {margin-top:1rem;color:var(--lab-accent);font-size:.62rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+.catalog .course h3 {font-size:1.27rem;font-weight:600;line-height:1.18;text-wrap:balance}
+.catalog p,.catalog li {font-size:.82rem;color:var(--lab-muted)}
+.catalog .course>p:last-child {margin-top:auto;padding-bottom:.3rem;font-weight:600}
+.catalog h1 {font-weight:600;margin-bottom:.4rem}
+.catalog h2 {margin:1.4rem 0 .7rem;font-weight:500}
+.catalog .demo {background:var(--lab-soft);align-items:center;border-radius:16px;overflow:hidden;margin:2rem 0 1rem}
+.catalog .demo>p {margin:0}
+.catalog .demo img {height:15rem;object-fit:cover}
+.catalog .demo>div {padding:1rem}
+.catalog .demo h2 {margin-top:0}
+@media(max-width:760px){.catalog .pair {grid-template-columns:minmax(0,1fr)}.catalog .demo {gap:0}.catalog .course h3 {font-size:1.1rem}.catalog .demo img {height:auto}}
+</style>
+
+<div class="catalog">
 <h1 id="course-and-service">Course and Service</h1>
-<p>Learn how AI works, put it to use in your daily routine, or work with AIone Lab to build a custom tool for your team.</p>
-<p><a class="md-button md-button--primary" href="#ai-courses">Explore courses</a>
-<a class="md-button" href="#custom-ai-services">Explore custom services</a></p>
+<p>Explore how AI learns, practice using it in everyday work, or <a href="#custom-ai-services">build a custom tool with AIone Lab</a>.</p>
 <h2 id="ai-courses">AI courses</h2>
-<div class="grid cards">
-<ul>
-<li>
-<p><strong>AI and Deep Learning Fundamentals</strong></p>
-<p>How does a neural network learn from its mistakes? Explore how models use feedback to improve, how they recognize patterns in images, and how transformers use context to interpret the same word in different sentences.</p>
-</li>
-<li>
-<p><strong>Practical AI Workshop</strong></p>
-<p>Set up a personal AI assistant and use it to organize your notes into a searchable knowledge base. Practice finding information across documents, turning notes into a presentation outline, and checking the results against your sources.</p>
-</li>
-</ul>
+<div class="pair">
+<div class="course">
+<p><a href="../assets/images/course-foundations.jpg"><img alt="AI applications in language, images, code, audio and reasoning" src="../assets/images/course-foundations.jpg" /></a></p>
+<p>01 / Theory</p>
+<h3 id="ai-and-deep-learning-fundamentals">AI and Deep Learning Fundamentals</h3>
+<p>How does a neural network learn from its mistakes? Explore how models recognize patterns in images and how transformers use context to tell an apple you eat from Apple the company.</p>
+<p><a href="mailto:support@aionelab.com?subject=AI%20and%20Deep%20Learning%20Fundamentals">Ask about the theory course ↗</a></p>
 </div>
-<p><a class="md-button" href="mailto:support@aionelab.com?subject=AI%20course%20inquiry">Ask about a course</a></p>
+<div class="course">
+<p><a href="../assets/images/course-workshop.jpg"><img alt="A student and a robot share tasks, with the student responsible for judgment and review" src="../assets/images/course-workshop.jpg" /></a></p>
+<p>02 / Hands-on</p>
+<h3 id="practical-ai-workshop">Practical AI Workshop</h3>
+<p>Turn a folder of notes into a searchable knowledge base. Set up your AI assistant, find material across documents, and draft a presentation outline you can check against the original sources.</p>
+<p><a href="mailto:support@aionelab.com?subject=Practical%20AI%20Workshop">Ask about the workshop ↗</a></p>
+</div>
+</div>
+<div class="pair demo">
+<p><a href="../projects/raspberry-pi-5-tank-stack-chan/"><img alt="AIone Lab’s Stack Chan companion robot" src="../assets/images/stackchan_RPi5.jpg" /></a></p>
+<div>
 <h2 id="custom-ai-services">Custom AI services</h2>
-<p>We can help teams automate repetitive work, search internal documents, or prototype a voice interface for a device. The starting point depends on what you already have.</p>
+<p>Bring us a repetitive task, a collection of documents, or an idea for a connected device. We’ll work with you to define what the first prototype should do.</p>
+<p><a href="../projects/raspberry-pi-5-tank-stack-chan/">See how Stack Chan responds to voice commands →</a></p>
+</div>
+</div>
 <table>
 <thead>
 <tr>
@@ -1933,6 +2011,7 @@
 </ol>
 <h3 id="discuss-a-project">Discuss a project</h3>
 <p>Email <a href="mailto:support@aionelab.com?subject=Custom%20AI%20project">support@aionelab.com</a> with a short description of the task, who will use the tool, and the systems it needs to work with. Include a target date or budget range if you have one. A fictional example is enough for the first conversation.</p>
+</div>
 
 
 
