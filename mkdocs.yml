@@ -79,7 +79,7 @@ nav:
           - Mini Tank: projects/tank-motor-assembly.md
           - M5Stack Chan Home Companion Robot: projects/raspberry-pi-5-tank-stack-chan.md
       - Biped Robots:
-          - Microduck Assembly & Course: projects/microduck.md
+          - Microduck Robot: projects/microduck.md
       - Quadruped Robots:
           - Quadruped Robot: projects/quadruped.md
           - LeRobot Arm: projects/lerobot.md

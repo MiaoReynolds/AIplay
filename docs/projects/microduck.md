@@ -1,107 +1,68 @@
 ---
-title: Build a Microduck | Assembly Guide and Robotics Course
-description: Build a Radxa ZERO 3W robot duck in six stages, map all 15 servos and explore balance in three hands-on robotics labs.
+title: Meet Microduck
+description: A tiny two-legged robot brings balance, expressive movement and embodied AI into the AIone Lab classroom.
 ---
 
-# Build a Microduck
+# Meet Microduck
 
-What has to happen before a robot duck can lift one foot? Build the legs, find out how five motors share the work on each side, then try shifting the duck’s weight without tipping it over.
+A tilt of the head makes it look curious. A small shift of the hips lets it pick up a foot. **Microduck** is a two-legged robot from Pollen Robotics, and the subject of our hands-on robotics project at AIone Lab.
 
-![Microduck robots sitting side by side in different colors](../assets/images/microduck-squad.jpg)
+<figure style="margin:1.4em 0">
+<img src="../../assets/images/microduck-squad.jpg" alt="A group of Microduck robots sitting side by side in different colors" style="width:100%;aspect-ratio:1.65;object-fit:cover;border-radius:14px">
+<figcaption>One design, a whole flock of personalities. Photo by Pollen Robotics.</figcaption>
+</figure>
 
-*Microduck in different colors. Product photography by [Pollen Robotics](https://store.pollen-robotics.com/products/microduck).*
+## What makes a duck look curious?
 
-**Radxa ZERO 3W kit · 15 servos · 6 build stages · 3 practical labs**
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1.25rem;align-items:center" markdown="1">
 
-[Start the build](#six-stages-from-loose-parts-to-standing) · [Explore the labs](#three-hands-on-robotics-labs)
-
-## Six stages from loose parts to standing
-
-Our workbench notes cover both legs and the hip assembly. The remaining stages follow the [47-step Radxa 3D guide](https://microduck-robot.com/zh-cn/tools/robot-duck-radxa-3d-assembly/). The photos show the design and range of motion. Use your kit’s diagrams for mounting and wiring.
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:1.3rem;align-items:center" markdown="1">
-
-<img src="../../assets/images/microduck-workbench.png" alt="Side view of the robot duck showing the neck, hip brackets and orange feet" style="width:100%;border-radius:12px" loading="lazy">
+<img src="../../assets/images/microduck-workbench.png" alt="A side view of the orange beak, articulated neck and wide feet" loading="lazy" style="width:100%;border-radius:12px">
 
 <div markdown="1">
 
-### 01 · Label every servo
+Watch the beak. When the duck turns toward you and pauses with its head slightly tilted, it can look as if it is listening. Change the timing of that same motion and it might seem surprised.
 
-**Steps 1–3.** Set up the controller on the bench. [Assign each servo its ID](https://microduck-robot.com/zh-cn/tools/servo-driver-board-setup/), read it back and label the casing before fitting the brackets. Keep the battery out during mechanical assembly.
+Five of Microduck’s **15 motors** move its neck, head and beak. The other ten control the legs. Even a small nod changes how the robot carries its weight over its feet.
 
-### 02 · Build the legs
-
-**Steps 4–14.** Start with the left thigh. Add the shin, ankle and foot, then fit the [hip link in 3D](https://microduck-robot.com/zh-cn/tools/robot-duck-radxa-3d-assembly/#step-hipLinkL). Mirror the assembly on the right and fit the soft soles.
-
-### 03 · Join the hips
-
-**Steps 15–21.** Mount the two hip rotation motors on the base. Fit the orientation sensor, brackets and side-tilt motors before closing the hip assembly. Attach both legs and check that the soles sit parallel.
+That connection between gesture and balance is what drew us to Microduck. Students can see the mechanics behind an expression and ask how much of its personality comes from timing alone.
 
 </div>
 </div>
 
-### Workbench notes
+## The moment before a step
 
-On our metal thigh plate, the opening was wider than the servo horn. Check the bearing against the horn and the plate separately before tightening anything. If the mounting holes do not line up, stop and check the fit.
-
-Most leg screws in our build were **M2 × 6 mm**. We used an **M2.5** screw at the ankle. Check the thread and depth on your own bracket before choosing the length.
-
-### Which motor moves which joint?
-
-Left and right follow the duck’s point of view. When the duck faces you, its right leg is on your left.
-
-<table>
-<thead><tr><th>Joint motion</th><th>Duck’s left</th><th>Duck’s right</th></tr></thead>
-<tbody>
-<tr><td>Hip rotation</td><td>20</td><td>10</td></tr>
-<tr><td>Hip side tilt</td><td>21</td><td>11</td></tr>
-<tr><td>Hip forward and back</td><td>22</td><td>12</td></tr>
-<tr><td>Knee bend</td><td>23</td><td>13</td></tr>
-<tr><td>Ankle tilt</td><td>24</td><td>14</td></tr>
-</tbody></table>
-
-!!! warning "Check the controller before labeling the legs"
-    The [Arduino UNO Q kit](https://microduck-robot.com/zh-cn/tools/robot-duck-3d-assembly/) swaps the left and right ID ranges. Use the map above only for the Radxa build.
-
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center">
-<img loading="lazy" style="border-radius:10px;width:100%" src="../../assets/images/microduck-standing.jpg" alt="Cream Microduck standing in an office">
-<img loading="lazy" style="border-radius:10px;width:100%" src="../../assets/images/microduck-sitting.jpg" alt="Cream Microduck sitting with bent knees">
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+<figure style="margin:0"><img loading="lazy" style="border-radius:10px;width:100%" src="../../assets/images/microduck-sitting.jpg" alt="Cream Microduck sitting low with folded legs"><figcaption>Sitting low</figcaption></figure>
+<figure style="margin:0"><img loading="lazy" style="border-radius:10px;width:100%" src="../../assets/images/microduck-standing.jpg" alt="Microduck standing upright in an office"><figcaption>Standing tall</figcaption></figure>
 </div>
 
-*Standing and sitting. Compare the angle of the shins and the height of the hips in each pose.*
+A seated duck rests close to the ground. Standing raises its body, and walking asks it to balance briefly on one foot. Before the first foot lifts, the duck has already begun moving its weight toward the other side.
 
-### 04 · Fit the body and neck
+For a class watching in slow motion, that tiny sideways movement is often the most interesting part of the walk.
 
-**Steps 22–28.** Install the rear support, battery contacts and power distribution board. Check cable clearance before closing the torso and thigh covers. Attach the neck and leave enough slack for it to bend.
+## From simulation to the classroom
 
-### 05 · Give the duck an expressive face
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+<figure style="margin:0"><img loading="lazy" style="border-radius:10px;width:100%" src="../../assets/images/microduck-simulation.jpg" alt="Virtual Microduck in a simulated office in MuJoCo"><figcaption>Inside MuJoCo</figcaption></figure>
+<figure style="margin:0"><img loading="lazy" style="border-radius:10px;width:100%" src="../../assets/images/microduck-control.jpg" alt="Physical Microduck with a handheld controller"><figcaption>In the real world</figcaption></figure>
+</div>
 
-**Steps 29–41.** Assemble the neck joints, fit the beak and attach the head. Mount the camera, distance sensor, Radxa board and expansion board. Check the speaker and sensor connections before closing the shell.
+A virtual duck can practice the same movement thousands of times. A physical duck has to cope with the floor under its feet, the grip of its soles and the weight of its body. That gap gives students a concrete way to explore **embodied AI**.
 
-**Head and neck IDs** — 30 moves the neck forward and back, 31 nods, 32 turns the head, 33 tilts it sideways and 34 opens the beak.
+Our planned course brings together three questions students can explore in teams:
 
-### 06 · Check the first stance
+- **Mechanics** — How do the hips, knees and ankles share the work of standing?
+- **Motion design** — Can the same nod look shy, eager or sleepy?
+- **Robot learning** — Why might a movement that works in simulation change on a real floor?
 
-**Steps 42–47.** Verify wiring against the kit diagram before installing the battery. Scan for all 15 servos and the orientation sensor (ID 200). Calibrate the neutral pose, verify the sensor responds in the correct direction and support the duck during its first stand.
+For the final showcase, each team will design a short greeting and explain one movement that gives its duck a distinct personality.
 
-## Three hands-on robotics labs
+## On the AIone Lab workbench
 
-![A Microduck demonstration with a game controller](../assets/images/microduck-control.jpg)
+Our Radxa ZERO 3W kit has reached the point where both legs meet the hip assembly. Balance and first-step trials are still ahead. The photos show Pollen Robotics’ production design, which differs from our classroom kit.
 
-### Lab 1 · Match a command to a joint
-
-Support the torso and test one joint at a time within its calibrated limits. One student calls out the ID while a partner records the joint and direction. Compare your results with the map above.
-
-### Lab 2 · Find a level stance
-
-On a flat surface, check whether both heels touch down together. If one lifts, inspect the bracket and neutral position. Change one setting at a time and photograph the stance before and after.
-
-### Lab 3 · Take the weight off one foot
-
-With a spotter supporting the robot against falls, shift its weight toward the right foot. Try lifting the left foot slightly, then set it down. Switch sides. Review the video frame by frame to see when the sole clears the ground.
-
-**Final project** — Film a supported stand, weight shift, foot lift and return. Submit the clip with your joint map and one adjustment that improved the motion.
+[Explore Microduck at Pollen Robotics](https://store.pollen-robotics.com/products/microduck) · [Explore the open-source software](https://github.com/pollen-robotics/microduck)
 
 ---
 
-Product photos by [Pollen Robotics](https://store.pollen-robotics.com/products/microduck). The [production robot](https://pollen-robotics.com/microduck/hardware/) uses different hardware from this Radxa kit. Assembly sequence and ID map adapted from [Microduck Robot’s interactive guide](https://microduck-robot.com/zh-cn/tools/robot-duck-radxa-3d-assembly/).
+*Product gallery and MuJoCo image by [Pollen Robotics](https://store.pollen-robotics.com/products/microduck). The portrait on the workbench is a separate project reference.*

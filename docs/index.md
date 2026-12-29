@@ -45,8 +45,8 @@ hide:
     <a href="projects/microduck/" class="bento-card">
       <div class="bento-content-wrapper">
         <span class="bento-tag">Robotics</span>
-        <h3 class="bento-title">Build a Microduck</h3>
-        <p class="bento-desc">Assemble a 15-servo robot duck in six stages, then explore balance and first steps in three hands-on labs.</p>
+        <h3 class="bento-title">Meet Microduck</h3>
+        <p class="bento-desc">How does a robot duck take its first step? Explore balance, expressive movement and embodied AI with a tiny two-legged robot.</p>
         <div class="bento-image-wrapper"><img decoding="async" src="assets/images/microduck-squad.jpg" alt="Microduck robots in different colors by Pollen Robotics"></div>
       </div>
     </a>
