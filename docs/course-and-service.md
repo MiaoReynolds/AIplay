@@ -5,32 +5,79 @@ hide:
   - toc
 ---
 
+<style>
+.catalog {max-width:min(1100px,calc(100vw - 2.6rem));margin:auto}
+.catalog .pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.catalog .course {background:var(--lab-surface);border:1px solid var(--lab-line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.catalog .course>p:first-child {margin:0;background:white;padding:.4rem}
+.catalog img {display:block;width:100%;margin:0}
+.catalog .course>p:first-child img {aspect-ratio:16/9}
+.catalog .course>p:not(:first-child),.catalog .course h3 {margin:0 1.1rem .8rem}
+.catalog .course>p:nth-child(2) {margin-top:1rem;color:var(--lab-accent);font-size:.62rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+.catalog .course h3 {font-size:1.27rem;font-weight:600;line-height:1.18;text-wrap:balance}
+.catalog p,.catalog li {font-size:.82rem;color:var(--lab-muted)}
+.catalog .course>p:last-child {margin-top:auto;padding-bottom:.3rem;font-weight:600}
+.catalog h1 {font-weight:600;margin-bottom:.4rem}
+.catalog h2 {margin:1.4rem 0 .7rem;font-weight:500}
+.catalog .demo {background:var(--lab-soft);align-items:center;border-radius:16px;overflow:hidden;margin:2rem 0 1rem}
+.catalog .demo>p {margin:0}
+.catalog .demo img {height:15rem;object-fit:cover}
+.catalog .demo>div {padding:1rem}
+.catalog .demo h2 {margin-top:0}
+@media(max-width:760px){.catalog .pair {grid-template-columns:minmax(0,1fr)}.catalog .demo {gap:0}.catalog .course h3 {font-size:1.1rem}.catalog .demo img {height:auto}}
+</style>
+
+<div class="catalog" markdown="1">
+
 # Course and Service
 
-Learn how AI works, put it to use in your daily routine, or work with AIone Lab to build a custom tool for your team.
-
-<a class="md-button md-button--primary" href="#ai-courses">Explore courses</a>
-<a class="md-button" href="#custom-ai-services">Explore custom services</a>
+Explore how AI learns, practice using it in everyday work, or [build a custom tool with AIone Lab](#custom-ai-services).
 
 ## AI courses
 
-<div class="grid cards" markdown>
+<div class="pair" markdown="1">
+<div class="course" markdown="1">
 
--   **AI and Deep Learning Fundamentals**
+[![AI applications in language, images, code, audio and reasoning](assets/images/course-foundations.jpg)](assets/images/course-foundations.jpg)
 
-    How does a neural network learn from its mistakes? Explore how models use feedback to improve, how they recognize patterns in images, and how transformers use context to interpret the same word in different sentences.
+01 / Theory
 
--   **Practical AI Workshop**
+### AI and Deep Learning Fundamentals
 
-    Set up a personal AI assistant and use it to organize your notes into a searchable knowledge base. Practice finding information across documents, turning notes into a presentation outline, and checking the results against your sources.
+How does a neural network learn from its mistakes? Explore how models recognize patterns in images and how transformers use context to tell an apple you eat from Apple the company.
+
+[Ask about the theory course ↗](mailto:support@aionelab.com?subject=AI%20and%20Deep%20Learning%20Fundamentals)
 
 </div>
+<div class="course" markdown="1">
 
-<a class="md-button" href="mailto:support@aionelab.com?subject=AI%20course%20inquiry">Ask about a course</a>
+[![A student and a robot share tasks, with the student responsible for judgment and review](assets/images/course-workshop.jpg)](assets/images/course-workshop.jpg)
+
+02 / Hands-on
+
+### Practical AI Workshop
+
+Turn a folder of notes into a searchable knowledge base. Set up your AI assistant, find material across documents, and draft a presentation outline you can check against the original sources.
+
+[Ask about the workshop ↗](mailto:support@aionelab.com?subject=Practical%20AI%20Workshop)
+
+</div>
+</div>
+
+<div class="pair demo" markdown="1">
+
+[![AIone Lab’s Stack Chan companion robot](assets/images/stackchan_RPi5.jpg)](projects/raspberry-pi-5-tank-stack-chan.md)
+
+<div markdown="1">
 
 ## Custom AI services
 
-We can help teams automate repetitive work, search internal documents, or prototype a voice interface for a device. The starting point depends on what you already have.
+Bring us a repetitive task, a collection of documents, or an idea for a connected device. We’ll work with you to define what the first prototype should do.
+
+[See how Stack Chan responds to voice commands →](projects/raspberry-pi-5-tank-stack-chan.md)
+
+</div>
+</div>
 
 | Where you are | How we can help | Example deliverable |
 | --- | --- | --- |
@@ -49,3 +96,5 @@ We can help teams automate repetitive work, search internal documents, or protot
 ### Discuss a project
 
 Email [support@aionelab.com](mailto:support@aionelab.com?subject=Custom%20AI%20project) with a short description of the task, who will use the tool, and the systems it needs to work with. Include a target date or budget range if you have one. A fictional example is enough for the first conversation.
+
+</div>
