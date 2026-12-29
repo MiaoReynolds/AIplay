@@ -1734,7 +1734,7 @@
   
   
   <span class="md-ellipsis">
-    Quadruped Robots
+    Biped Robots
     
   </span>
   
@@ -1744,6 +1744,78 @@
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            Biped Robots
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../microduck/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Microduck Robot Duck
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Quadruped Robots
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_7">
             <span class="md-nav__icon md-icon"></span>
             Quadruped Robots
           </label>
@@ -2210,10 +2282,10 @@ pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </s
 <li><code>small</code> (sometimes acceptable)</li>
 </ul>
 <p>Quick test:</p>
-<div class="highlight"><pre><span></span><code>python<span class="w"> </span>-<span class="w"> </span><span class="s">&lt;&lt;'PY'</span>
+<div class="highlight"><pre><span></span><code>python<span class="w"> </span>-<span class="w"> </span><span class="s">&lt;&lt;&#39;PY&#39;</span>
 <span class="s">from faster_whisper import WhisperModel</span>
-<span class="s">model = WhisperModel("tiny")</span>
-<span class="s">print("Whisper tiny loaded")</span>
+<span class="s">model = WhisperModel(&quot;tiny&quot;)</span>
+<span class="s">print(&quot;Whisper tiny loaded&quot;)</span>
 <span class="s">PY</span>
 </code></pre></div>
 <hr />
@@ -2223,7 +2295,7 @@ pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </s
 </code></pre></div>
 <p>Test:</p>
 <div class="highlight"><pre><span></span><code>edge-tts<span class="w"> </span><span class="se">\</span>
---text<span class="w"> </span><span class="s2">"Hello from Raspberry Pi"</span><span class="w"> </span><span class="se">\</span>
+--text<span class="w"> </span><span class="s2">&quot;Hello from Raspberry Pi&quot;</span><span class="w"> </span><span class="se">\</span>
 --write-media<span class="w"> </span>test.mp3
 
 ffplay<span class="w"> </span>test.mp3
@@ -2241,9 +2313,9 @@ Docs: <a href="https://api-docs.deepseek.com">https://api-docs.deepseek.com</a><
 <p>Example:</p>
 <div class="highlight"><pre><span></span><code><span class="nt">llm</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">provider</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">openai</span>
-<span class="w">  </span><span class="nt">api_key</span><span class="p">:</span><span class="w"> </span><span class="s">"YOUR_API_KEY"</span>
-<span class="w">  </span><span class="nt">model</span><span class="p">:</span><span class="w"> </span><span class="s">"deepseek-chat"</span>
-<span class="w">  </span><span class="nt">base_url</span><span class="p">:</span><span class="w"> </span><span class="s">"https://api.deepseek.com"</span>
+<span class="w">  </span><span class="nt">api_key</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;YOUR_API_KEY&quot;</span>
+<span class="w">  </span><span class="nt">model</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;deepseek-chat&quot;</span>
+<span class="w">  </span><span class="nt">base_url</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://api.deepseek.com&quot;</span>
 
 <span class="nt">voice</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">enabled</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
