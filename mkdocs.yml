@@ -88,6 +88,7 @@ nav:
       # - Building the Display Device: tutorials/screen-howto.md
       # - Setting Up LeRobot: tutorials/lerobot-setup.md
 
+  - Course and Service: course-and-service.md
   - About: about.md
   - Contact: contact.md
 
